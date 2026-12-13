@@ -14,6 +14,9 @@ import '../screens/designs/design_detail_screen.dart';
 import '../screens/favorites/favorites_screen.dart';
 import '../screens/search/search_screen.dart';
 import '../screens/about/about_screen.dart';
+import '../screens/analytics/analytics_screen.dart';
+import '../screens/auth/login_screen.dart';
+import '../screens/auth/signup_screen.dart';
 
 class AppRoutes {
   static const splash = '/';
@@ -31,6 +34,9 @@ class AppRoutes {
   static const favorites = '/favorites';
   static const search = '/search';
   static const about = '/about';
+  static const analytics = '/analytics';
+  static const login = '/login';
+  static const signup = '/signup';
 
   static final Map<String, WidgetBuilder> routes = {
     splash: (_) => const SplashScreen(),
@@ -48,5 +54,8 @@ class AppRoutes {
     favorites: (_) => const FavoritesScreen(),
     search: (_) => const SearchScreen(),
     about: (_) => const AboutScreen(),
+    analytics: (_) => const AnalyticsScreen(),
+    login: (_) => const LoginScreen(),
+    signup: (_) => const SignupScreen(),
   };
 }
